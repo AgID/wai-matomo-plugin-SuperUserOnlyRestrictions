@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1
+
+Updated Matomo version requirement (Matomo 5)
+
 ## 1.1.0
 
 Updated Matomo version requirement
